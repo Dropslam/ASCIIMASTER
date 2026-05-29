@@ -1,0 +1,41 @@
+# ASCIIMASTER - Sample URLs for Testing
+# Legal, open-source, and educational content sources
+
+# Wikipedia (CC-BY-SA)
+https://en.wikipedia.org/wiki/Machine_learning
+https://en.wikipedia.org/wiki/Artificial_intelligence
+https://ko.wikipedia.org/wiki/인공지능
+
+# Public Domain / Open Data
+https://www.gutenberg.org/cache/epub/1661/pg1661.txt
+https://archive.org/details/openlibraries
+
+# Academic / Open Access
+https://arxiv.org/abs/2001.00001
+https://scholar.google.com/
+
+# Open Source Documentation
+https://github.com/tensorflow/tensorflow/blob/master/README.md
+https://github.com/pytorch/pytorch
+
+# Creative Commons Licensed Content
+https://commons.wikimedia.org/wiki/Main_Page
+https://unsplash.com/
+
+# Government Resources (Public Domain)
+https://www.usgs.gov/
+https://www.nasa.gov/
+
+# Open Educational Resources
+https://www.khanacademy.org/
+https://www.coursera.org/
+
+# Creative Commons Search
+https://search.creativecommons.org/
+
+# Open Data Portals
+https://www.data.gov/
+https://opendata.aws/
+
+# Note: Uncomment URLs to actually test
+# Make sure each URL is legal to scrape and respectful of robots.txt
